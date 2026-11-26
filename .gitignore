@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Notebook/runtime outputs
+azure_packing_trace/
+fcmappo_results/
+fcmappo_figures/
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

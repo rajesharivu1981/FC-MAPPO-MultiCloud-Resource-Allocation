@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated FC-MAPPO manuscript."
+title: "FC-MAPPO: Fairness-Constrained Multi-Agent PPO for Joint Dynamic Pricing and VM Placement in Multi-Cloud Systems"
+type: software
+abstract: "Research implementation of fairness-constrained multi-agent reinforcement learning for joint dynamic pricing and VM placement in heterogeneous multi-cloud systems."
